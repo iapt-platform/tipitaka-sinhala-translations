@@ -1,0 +1,3 @@
+# 核查原件保留在本地，公开分发前逐项核实授权。
+**/samples/*
+!**/samples/README.md

@@ -1,0 +1,8 @@
+核实日期为 2026-12-29 UTC。只附书目、测量数据与来源链接，不包含原书或语料。
+scans.csv 为 Tipitaka.lk 图书馆。书目页有时触发浏览器验证。请从书目页取得当次下载地址，签名直链会过期。每件请求开头 512 字节和末尾 1024 字节，检查 %PDF-、%%EOF，用 Content-Range 核总长度。“整件下载并解析”另已下载全文、核对总长度并用 pdfinfo 解析页数，未逐页校勘。表内编号是网站 ID，非印本原书册号。102–150 为巴利义注目录中 01–49，268–326 为 BJT，629–644 中选取十项 de Zoysa 注释类，1378、1470 为复注样本。
+IA-BJT.csv 为 https://archive.org/details/tipitaka-sri-lanka 的普通 PDF 清单。与图书馆按文件名对应，未确认二进制完全相同。IA 直链只实测 01 和 57。
+de-Zoysa.csv 依 Deegalle 2022 表 3（印刷页 36–37）对应。https://journals.sjp.ac.lk/index.php/vjhss/article/download/5937/4414
+texts.csv 逐文件计数。源码来自 https://github.com/pathnirvana/tipitaka.lk/commit/dbc3a84f3a9b13e72efd1e726cb14eafbe019ac5 ，另测 v2.0 data.zip。记录是 pages 数组元素。正文计 entries 的 text 去除前后空白后的字符数，不含脚注，非空可能只含标题。text-apz 为独立简明僧文文件，计 entries 内字符串，巴利栏不适用。普通 text 目录中 atta- 为义注，anya-vm 为清净道论，其他为三藏。文件不能直接折算为印本册数。
+gaps.csv 记录两个版本均出现的义注僧文栏空白，以源码快照的 pageNum 标识。空栏不证明漏译。
+releases.csv 为 GitHub v2.0 下载检查，程序未运行。
+SLTP.csv 为 Access to Insight 目录所列经藏 UTF-8 正文链接。状态码只说明传输，未逐字校勘。https://accesstoinsight.org/tipitaka/sltp/
