@@ -2,6 +2,8 @@
 
 2026-12-29 · [版本及获取入口](README.md) · [首次调查](REPORT.md)
 
+本页仅列已取得正文样本的七项材料。第 3 项是 [Pitaka.lk 简明改编本](sarala/README.md)，第 5 项是 [Buddhist Cultural Centre 僧文义注](bcc-atuwa/README.md)。[同一出版社的简明经藏](bcc-sutta/README.md)只核到书目，尚未确认与第 3 项的经藏正文是否相同。
+
 这里区分国家出版支持、学者评价、寺院传播和读者反馈。没有找到涵盖七种译本的全国僧团调查或全国销量统计。以下定位是依据所列资料作出的归纳，不能代表全体斯里兰卡佛教徒。四种正藏译本、义注、复注的用途不同。
 
 ## 1. BJT · 国家支持的巴僧对照参照本
@@ -14,7 +16,7 @@
 
 [Mahinda Deegalle 2022 年论文](https://journals.sjp.ac.lk/index.php/vjhss/article/view/5937)把这项在家人主持、有僧俗协助的翻译工程置于普及佛典阅读的历史中，肯定其首部完整僧译的意义。[正文第 39–41 页](https://journals.sjp.ac.lk/index.php/vjhss/article/download/5937/4414#page=12)记载 2015 年全系列重印，也引述 Kiriällē Ñāṇavimala 对个人主导三藏编辑的质疑。论文作者明确说无法确定这段批评是否针对 de Zoysa。历史影响有据，当代寺院普遍指定使用的说法缺证。
 
-## 3. Pitaka.lk 简明本 · 面向日常阅读的数字普及本
+## 3. Pitaka.lk 简明改编本 · 面向日常阅读的数字普及本
 
 [Google Play](https://play.google.com/store/apps/details?hl=en&id=lk.pitaka.saralatipitaka)查询时页首显示 10 万次以上下载、约 1,310 条评论。公开评论有人肯定夜间模式和书签，也有人希望能标记已读经文。[阅读器](https://pitaka.lk/main/)强调易懂的现代僧文和巴利对照。这些证据表明应用有实际读者，下载量跨地区、跨版本，无法折算斯里兰卡僧众人数，也不能证明译文准确性。它与 de Zoysa 原译有继承关系，比较译本时要记录。
 
@@ -24,7 +26,7 @@
 
 [Deegalle 第 42 页](https://journals.sjp.ac.lk/index.php/vjhss/article/download/5937/4414#page=15)提到围绕该译者诠释佛说的批评。可以确认有争议，不能据此断定特定经句误译或全体僧团反对。研究针对寺院运动和译者，未逐条审定 tripitaka.online 当前文本。
 
-## 5. BCC 僧文义注 · 传统注释的成套阅读工具
+## 5. Buddhist Cultural Centre 僧文义注 · 传统注释的成套阅读工具
 
 [斯里兰卡 Sunday Times](https://www.sundaytimes.lk/110515/Plus/plus_01.html)报道该中心的佛教出版与保存活动。[出版目录](https://online.buddhistcc.com/books/sinhala-attakatha-47-complete-set-of-books.html)及[应用首页](https://github.com/pathnirvana/tipitaka.lk/blob/dbc3a84f3a9b13e72efd1e726cb14eafbe019ac5/web/src/views/Welcome.vue#L3-L10)共同证明有纸本系列和数字平台采用。其价值在于让僧文读者查阅传统解释。项目方提示可能误译或漏译，未查到全国僧院统一指定此译本的依据。详见 [D6](D6-BCC.md)。
 
