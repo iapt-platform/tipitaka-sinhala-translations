@@ -8,18 +8,18 @@
 
 核查日期为 2026-12-29。根本（Mūla）指律、经、论三藏正文，义注（Aṭṭhakathā）与复注（Ṭīkā）另计。**全部**指所列版本的文件或册号齐全，未逐句校勘。**部分**指仅核到部分内容或已知有空缺。**未核到**表示尚未确认该格式的获取渠道。
 
-| 版本 | 层级与覆盖范围 | 电子化文本 | PDF |
-|---|---|---|---|
-| [BJT 巴僧对照本](bjt/README.md) | **根本 · 律、经、论** | **部分**。[双语 JSON](https://github.com/pathnirvana/tipitaka.lk/tree/master/public/static/text) · [离线 ZIP](https://github.com/pathnirvana/tipitaka.lk/releases/download/v2.0/data.zip)。律、经各页有僧文，论藏《发趣论》7 个文件的 1,660 条页面记录缺僧文 | **全部册号**。[扫描目录](https://tipitaka.lk/library/267) 01–57 连续，31 分两件，另有导言。59 件通过首尾检查，整件取得导言和 01、56、57。[IA](https://archive.org/details/tipitaka-sri-lanka) 直链抽测返回 429 |
-| [Pitaka.lk 简明改编本](sarala/README.md) | **根本 · 律、经、论**。基于 de Zoysa 原译改编 | **全部**。[僧文 JSON](https://github.com/pathnirvana/tipitaka.lk/tree/master/public/static/text-apz) 与 BJT 根本 190 个文件逐名对应，律 24、经 128、论 38，含《发趣论》。15,156 条页面记录均有僧文 | 未核到 |
-| [A. P. de Zoysa 原译](de-zoysa/README.md) | **根本 38 册、注释类 10 册** | **根本部分**。[旧字体 HTML](https://www.dhammatalks.net/tipitaka/) 须转码，已取[《梵网经》](https://www.dhammatalks.net/tipitaka/2Sutta-Pitaka/1Digha-Nikaya/Digha1/01-brahmajala-s.html)。[整包 ZIP](https://www.dhammatalks.net/tipitaka/tipitaka.zip) 返回 404。注释类未核到电子文本 | **注释类全部 10 册**。[扫描目录](https://tipitaka.lk/library/623)中[第 39–48 册](audit/de-Zoysa.csv)均已解析，含长部义注 3、中部义注 4、相应部义注 1、清净道论 2。根本 1–38 册未定位 |
-| [Mahamevnawa](mahamevnawa/README.md) | **根本部分 · [经藏五部](https://www.tripitaka.online/)**。律、论未核到 | [双语 JSON API](https://www.tripitaka.online/api/sutta/17) · [抓取项目](https://github.com/chrishanthacosta/tripitaka-online)，实测两经 | 未核到 |
-| [Buddhist Cultural Centre 僧文义注](bcc-atuwa/README.md) | **义注部分 · 律、经、论**。[全套书目对应待核](D6-BCC.md) | [双语 JSON](https://github.com/pathnirvana/tipitaka.lk/blob/dbc3a84f3a9b13e72efd1e726cb14eafbe019ac5/public/static/text/atta-kn-bv.json) · [离线版](bcc-atuwa/releases/README.md)。律 7、经 77、论 9 个文件，25 条页面记录僧文全空 | [扫描目录](https://tipitaka.lk/library/717)列 37 件，仅核目录，未下载。[出版社纸本套装](https://online.buddhistcc.com/books/sinhala-attakatha-47-complete-set-of-books.html)列 47 册 |
-| [Goḍakanda 长部复注](godakanda-tika/README.md) | **复注部分 · 《戒蕴品》一册** | 未核到 | [799 页扫描本](https://tipitaka.lk/library/1378)已整件解析 |
-| [TipitakaPali 复注译文](tipitakapali-tika/README.md) | **复注部分 · 中部复注第一部分** | 已取[巴僧对照 HTML](https://tipitakapali.org/translation/si/s0201t.tik)样本，AI 辅助 | 未核到 |
-| [Buddhist Cultural Centre 简明经藏](bcc-sutta/README.md) | **仅书目 · 根本部分**。[出版方目录](https://online.buddhistcc.com/tripitaka-sinhala-translation.html)列经藏五部，与 Pitaka.lk 的关系待核 | 未取得 | 未取得 |
-| [ACBC](acbc/README.md) | **仅书目 · 根本部分**。[历史版本目录](https://tipitaka.lk/library/682)列有巴僧对照分册 | 未核到 | 未核实整套 |
-| [Śrī Pāda](sri-pada/README.md) | **仅书目 · 根本**。[历史版本目录](https://tipitaka.lk/library/682)列有巴利分册，僧译范围待核 | 未核到 | 未核实整套 |
+| 序号 | 版本 | 层级与覆盖范围 | 电子化文本 | PDF |
+|---:|---|---|---|---|
+| 1 | [BJT 巴僧对照本](bjt/README.md) | **根本 · 律、经、论** | **部分**。[双语 JSON](https://github.com/pathnirvana/tipitaka.lk/tree/master/public/static/text) · [离线 ZIP](https://github.com/pathnirvana/tipitaka.lk/releases/download/v2.0/data.zip)。律、经各页有僧文，论藏《发趣论》7 个文件的 1,660 条页面记录缺僧文 | **全部册号**。[扫描目录](https://tipitaka.lk/library/267) 01–57 连续，31 分两件，另有导言。59 件通过首尾检查，整件取得导言和 01、56、57。[IA](https://archive.org/details/tipitaka-sri-lanka) 直链抽测返回 429 |
+| 2 | [Pitaka.lk 简明改编本](sarala/README.md) | **根本 · 律、经、论**。基于 de Zoysa 原译改编 | **全部**。[僧文 JSON](https://github.com/pathnirvana/tipitaka.lk/tree/master/public/static/text-apz) 与 BJT 根本 190 个文件逐名对应，律 24、经 128、论 38，含《发趣论》。15,156 条页面记录均有僧文 | 未核到 |
+| 3 | [A. P. de Zoysa 原译](de-zoysa/README.md) | **根本 38 册、注释类 10 册** | **根本部分**。[旧字体 HTML](https://www.dhammatalks.net/tipitaka/) 须转码，已取[《梵网经》](https://www.dhammatalks.net/tipitaka/2Sutta-Pitaka/1Digha-Nikaya/Digha1/01-brahmajala-s.html)。[整包 ZIP](https://www.dhammatalks.net/tipitaka/tipitaka.zip) 返回 404。注释类未核到电子文本 | **注释类全部 10 册**。[扫描目录](https://tipitaka.lk/library/623)中[第 39–48 册](audit/de-Zoysa.csv)均已解析，含长部义注 3、中部义注 4、相应部义注 1、清净道论 2。根本 1–38 册未定位 |
+| 4 | [Mahamevnawa](mahamevnawa/README.md) | **根本部分 · [经藏五部](https://www.tripitaka.online/)**。律、论未核到 | [双语 JSON API](https://www.tripitaka.online/api/sutta/17) · [抓取项目](https://github.com/chrishanthacosta/tripitaka-online)，实测两经 | 未核到 |
+| 5 | [Buddhist Cultural Centre 僧文义注](bcc-atuwa/README.md) | **义注部分 · 律、经、论**。[全套书目对应待核](D6-BCC.md) | [双语 JSON](https://github.com/pathnirvana/tipitaka.lk/blob/dbc3a84f3a9b13e72efd1e726cb14eafbe019ac5/public/static/text/atta-kn-bv.json) · [离线版](bcc-atuwa/releases/README.md)。律 7、经 77、论 9 个文件，25 条页面记录僧文全空 | [扫描目录](https://tipitaka.lk/library/717)列 37 件，仅核目录，未下载。[出版社纸本套装](https://online.buddhistcc.com/books/sinhala-attakatha-47-complete-set-of-books.html)列 47 册 |
+| 6 | [Goḍakanda 长部复注](godakanda-tika/README.md) | **复注部分 · 《戒蕴品》一册** | 未核到 | [799 页扫描本](https://tipitaka.lk/library/1378)已整件解析 |
+| 7 | [TipitakaPali 复注译文](tipitakapali-tika/README.md) | **复注部分 · 中部复注第一部分** | 已取[巴僧对照 HTML](https://tipitakapali.org/translation/si/s0201t.tik)样本，AI 辅助 | 未核到 |
+| 8 | [Buddhist Cultural Centre 简明经藏](bcc-sutta/README.md) | **仅书目 · 根本部分**。[出版方目录](https://online.buddhistcc.com/tripitaka-sinhala-translation.html)列经藏五部，与 Pitaka.lk 的关系待核 | 未取得 | 未取得 |
+| 9 | [ACBC](acbc/README.md) | **仅书目 · 根本部分**。[历史版本目录](https://tipitaka.lk/library/682)列有巴僧对照分册 | 未核到 | 未核实整套 |
+| 10 | [Śrī Pāda](sri-pada/README.md) | **仅书目 · 根本**。[历史版本目录](https://tipitaka.lk/library/682)列有巴利分册，僧译范围待核 | 未核到 | 未核实整套 |
 
 **电子化文本**可由程序读取。Buddhist Cultural Centre（佛教文化中心）义注在 [Tipitaka.lk 源码](https://github.com/pathnirvana/tipitaka.lk/tree/dbc3a84f3a9b13e72efd1e726cb14eafbe019ac5/public/static/text)和 [v2.0 离线包](https://github.com/pathnirvana/tipitaka.lk/releases/download/v2.0/data.zip)中均为同一批 93 个 `atta-*.json`，无需 OCR。僧文在 `pages[].sinh.entries[].text`，巴利文在 `pages[].pali.entries[].text`。[读取示例及分藏统计](bcc-atuwa/github/README.md)
 
